@@ -1,0 +1,19 @@
+{
+"translate": {
+"Shutdown": "关闭电源",
+"Cancel shutdown": "撤销关机",
+"Enable power control": "启用电源控制",
+"Off by default. Adds a shutdown button to the Options panel.": "默认关闭。开启后在选项面板添加关机按钮。",
+"Countdown": "倒计时",
+"Delay before shutdown. Cancel works during this window.": "关机前的等待秒数，期间可撤销。",
+"Browser power control in the Options panel: delayed shutdown and cancel. Visible to admins only.": "选项面板电源控制：延时关机与撤销，仅管理员可见。",
+"powerctl_shutdown_hint": "点击延时关机",
+"powerctl_cancel_hint": "点击撤销已排定的关机",
+"powerctl_ok_shutdown": "已安排关机",
+"powerctl_ok_cancel": "已撤销关机",
+"powerctl_request_failed": "请求失败",
+"powerctl_disabled": "电源控制未启用",
+"powerctl_admin_required": "需要管理员登录",
+"powerctl_exec_failed": "系统命令执行失败"
+}
+}

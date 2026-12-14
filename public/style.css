@@ -1,0 +1,34 @@
+/* Options-panel button, styled like HFS's own dialog buttons (admin-link, etc.)
+   DOM order inside the flex column: [our button] [admin-link] [all other options].
+   Reorder visually to: [admin-link] [our button] [all other options]. */
+#powerctl-option {
+    order: 1;
+    display: flex;
+    align-items: center;
+    gap: .5em;
+    width: 100%;
+    box-sizing: border-box;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* everything after admin-link in the DOM goes after our button */
+.options-dialog #admin-link ~ * { order: 2; }
+
+#powerctl-option .hfs-power-option-icon {
+    display: inline-flex;
+    align-items: center;
+    height: 1em;
+}
+
+/* scheduled state is shown by the label and border, never by recoloring the
+   icon: tinting it made the glyph look like it disappeared on light themes. */
+#powerctl-option.is-scheduled {
+    outline: 1px solid currentColor;
+    outline-offset: -1px;
+}
+
+#powerctl-option:disabled {
+    opacity: .6;
+    cursor: default;
+}
